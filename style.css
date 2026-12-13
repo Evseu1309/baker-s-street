@@ -1,0 +1,95 @@
+body{
+    font-size: 20px;
+    margin: 0 auto;
+    width: 1169px;
+    padding: 0 auto;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.product img{
+    width:100px;
+    height:100px;
+}
+
+.product{
+    width: 200px;
+    box-shadow: -13px -9px 100px 0px rgba(34, 60, 80, 0.07);border-radius: 11px;
+    margin: 20px;
+    padding: 30px;
+}
+
+header {
+    background-image: url(https://learn.algoritmika.org/uploads/student/70670487/6b15645e26cff.jpeg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 600px;
+    color: white;
+    padding-bottom: 0px;
+    background-color: #a68f7d;
+}
+
+.about{
+    background-color: #a68f7d	;
+    padding-top: 10px ;
+    padding-left: 50px;
+    padding-right:100px ;
+    padding-bottom: 20px ;
+    color: white;
+}
+
+.assortment{
+    display: flex;
+    justify-content: space-around;
+    position: relative;
+
+}
+
+.assortment_img{
+    position: absolute;
+    right: 0px;
+    top: -30px;
+}
+
+.assortment_text{
+    margin-right: 450px;
+}
+
+.header_info{
+    margin-left:50px ;
+}
+
+nav{
+    display: flex;
+    justify-content: space-around;
+}
+
+.nav-link{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+.header_info a{
+    text-decoration: none;
+    color: aliceblue;
+}
+
+ul{
+    list-style-type:none ;
+    color:grey;
+}
+
+footer{
+    background-color: #343a40;
+    color: white;
+}
+
+.podval{
+    justify-content:space-around ;
+    display:flex ;
+}
